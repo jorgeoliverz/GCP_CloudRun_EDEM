@@ -7,6 +7,7 @@ const quotes = [
   "Cada error que depuras hoy es una lección que ya no tendrás que aprender mañana.",
   "No tienes que saberlo todo para empezar; tienes que empezar para llegar a saberlo.",
   "Los grandes sistemas se construyen con pequeños despliegues, uno tras otro."
+  "La mejor manera de predecir el futuro es creándolo."
 ];
 
 // HTTP function named 'randomQuote' (this is the entry point / --function).
